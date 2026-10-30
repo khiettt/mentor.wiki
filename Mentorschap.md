@@ -83,5 +83,14 @@ Tekort -------------*-------------- Teveel
 
 Tekort ---------*------------------ Teveel
 
+## Feedback studenten 
+
+Uit de feedback van de studenten kwam naar voren dat ik mijn aandacht beter over de verschillende tafels mag verdelen. Ik merk dat ik dit soms lastig vind, omdat ik geneigd ben om langer bij één student of groepje te blijven.
+
+De komende periode wil ik hieraan werken door bewuster rond te lopen, mijn aandacht beter te verdelen en regelmatig overzicht te houden over de hele klas. Zo wil ik ervoor zorgen dat iedere student voldoende aandacht en begeleiding krijgt.
+
+<img width="584" height="712" alt="tempImageih0dSz" src="https://github.com/user-attachments/assets/5ef58f68-523c-45b9-a7ca-326c34e1ca41" />
+
+
 
 
